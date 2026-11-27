@@ -1,5 +1,7 @@
 # shipyard
 
+> The old way I used to work with agents. It no longer addresses the main agentic issues, frontier AI doesn't need strict guiderails anymore. Deprecated
+
 A portable, doc-driven set of agent skills — plain markdown, no tool-specific
 instructions — that encode one opinionated development flow: **plan a change,
 align on it, ship it as a reviewable PR, distil what it changed into the
